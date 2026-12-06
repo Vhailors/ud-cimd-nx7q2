@@ -1,10 +1,10 @@
 {
- "client_id": "https://raw.githubusercontent.com/Vhailors/ud-cimd-nx7q2/main/meta.json",
+ "client_id": "https://vhailors.github.io/ud-cimd-nx7q2/meta.json",
  "client_name": "authz-research-nx7q2",
  "client_uri": "https://mcp.tangem.org/",
  "token_endpoint_auth_method": "private_key_jwt",
  "token_endpoint_auth_signing_alg": "RS256",
- "jwks_uri": "https://raw.githubusercontent.com/Vhailors/ud-cimd-nx7q2/main/jwks.json",
+ "jwks_uri": "https://officially-stream-lambda-learning.trycloudflare.com/jwks.json",
  "grant_types": [
   "client_credentials",
   "authorization_code"
